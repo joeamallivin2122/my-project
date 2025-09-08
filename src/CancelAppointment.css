@@ -1,0 +1,87 @@
+.cancel-appointment {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  .cancel-appointment h2 {
+    color: #d9534f;
+    margin-bottom: 20px;
+  }
+  
+  .cancel-appointment p {
+    font-size: 16px;
+    color: #333;
+    margin: 5px 0;
+  }
+  
+  .cancel-appointment label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #555;
+  }
+  
+  .cancel-appointment textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: none;
+  }
+  
+  .cancel-appointment button {
+    width: 48%;
+    padding: 10px;
+    margin-top: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .cancel-appointment button:first-of-type {
+    background: #d9534f;
+    color: white;
+  }
+  
+  .cancel-appointment button:first-of-type:hover {
+    background: #c9302c;
+  }
+  
+  .cancel-appointment button:last-of-type {
+    background: #6c757d;
+    color: white;
+  }
+  
+  .cancel-appointment button:last-of-type:hover {
+    background: #5a6268;
+  }
+  
+  /* Success Message Styles */
+  .success-box {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .success-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    background-color: #28a745;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+  }
+  

@@ -1,0 +1,32 @@
+.edit-doctor {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.edit-doctor .form-group {
+  margin-bottom: 15px;
+}
+
+.edit-doctor input {
+  width: 100%;
+  padding: 8px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.save-btn {
+  background: #4caf50;
+  color: #fff;
+  padding: 8px 16px;
+}
+
+.cancel-btn {
+  background: #f44336;
+  color: #fff;
+  padding: 8px 16px;
+}

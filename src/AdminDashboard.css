@@ -1,0 +1,234 @@
+/* General styles for admin dashboard */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #181194;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align items to the top */
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  border-bottom: 1px solid #444;
+}
+
+.sidebar ul li.active {
+  background-color: #555;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 0;
+}
+
+.logout-btn {
+  padding: 8px 16px;
+  background-color: #f44336;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+.logout-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Stats Section with connected boxes */
+.stats {
+  display: flex;
+  justify-content: space-around; /* Spread out the stat boxes */
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.stat-box {
+  background-color: #fff;
+  padding: 5px 5px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 33%; /* Each box takes about 1/3rd of the container width */
+ 
+}
+
+.stat-box h3 {
+  margin: 0;
+  font-size: 40px; /* Increase font size for better visibility */
+  color: #333;
+}
+
+.stat-box p {
+  font-size: 18px; /* Slightly larger font for clarity */
+  color: #777;
+}
+
+/* Fix for last box not having extra margin */
+.stat-box:last-child {
+  margin-right: 0; /* Remove right margin on the last box */
+}
+
+.bookings {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.bookings h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.bookings ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.bookings li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.bookings .status {
+  font-weight: bold;
+}
+
+.bookings .status.completed {
+  color: green;
+}
+
+.bookings .status.upcoming {
+  color: blue;
+}
+
+.bookings .status.cancelled {
+  color: red;
+}
+
+.add-doctor-form,
+.doctors-list {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.doctor-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn,
+.remove-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.edit-btn {
+  background-color: #2196f3;
+  color: #fff;
+}
+
+.remove-btn {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #1976d2;
+}
+
+.remove-btn:hover {
+  background-color: #d32f2f;
+}
+
+
+/* Styles for the Patients List Section */
+.patients-list {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.patients-list h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.patients-table th, .patients-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.patients-table th {
+  background-color: #333;
+  color: white;
+}
+
+.patients-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.details-btn {
+  padding: 6px 12px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.details-btn:hover {
+  background-color: #1976d2;
+}

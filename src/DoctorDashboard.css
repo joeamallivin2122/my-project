@@ -1,0 +1,230 @@
+/* Main container - Uses full screen */
+.doctor-dashboard {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f4f6f9;
+    overflow: hidden;
+  }
+  
+  /* Sidebar - Fixed width */
+  .sidebar {
+    width: 250px;
+    background-color: #3b82f6;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+  }
+  
+  /* Sidebar Header */
+  .sidebar-header {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  /* Sidebar Menu */
+  .sidebar-menu {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .sidebar-menu a {
+    display: block;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    transition: background 0.3s;
+    border-radius: 5px;
+  }
+  
+  .sidebar-menu a:hover {
+    background: #2563eb;
+  }
+  
+  /* Main Content - Takes Full Width */
+  .main-content {
+    flex: 1;
+    margin-left: 250px; /* Push content to the right */
+    padding: 20px;
+    width: calc(100vw - 250px); /* Ensure full width */
+  }
+  
+  /* Header */
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    width: 100%;
+  }
+  
+  /* Logout Button */
+  .logout-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .logout-btn:hover {
+    background: #dc2626;
+  }
+  
+  /* Dashboard content (3 cards) */
+  .dashboard-content {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: space-between;
+  }
+  
+  .card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .card h3 {
+    color: #333;
+  }
+  
+  .card p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3b82f6;
+  }
+  
+  /* Patient Appointments Section */
+  .appointments-section {
+    margin-top: 30px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Table Styling */
+  .appointments-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .appointments-table th, .appointments-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+  }
+  
+  .appointments-table th {
+    background-color: #3b82f6;
+    color: white;
+  }
+  
+  /* Status Colors */
+  .cancelled td {
+    background-color: #fcdcdc;
+    color: red;
+  }
+  
+  .completed td {
+    background-color: #d4edda;
+    color: green;
+  }
+  
+  .booked td {
+    background-color: #fff3cd;
+    color: #856404;
+  }
+  .cancel-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .cancel-btn:hover {
+    background-color: darkred;
+  }
+  
+  .appointments-section, .patients-section {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .appointments-table, .patients-list {
+    width: 100%;
+    margin-top: 15px;
+  }
+  
+  .appointments-table th, .appointments-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+  
+  .appointments-table th {
+    background: #f5f5f5;
+    font-weight: bold;
+  }
+  
+  .appointments-table tr.booked {
+    background: #ffeeba;
+  }
+  
+  .appointments-table tr.completed {
+    background: #d4edda;
+  }
+  
+  .cancel-btn {
+    background: red;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .cancel-btn:hover {
+    background: darkred;
+  }
+  
+  .no-appointments, .no-patients {
+    text-align: center;
+    font-size: 16px;
+    color: gray;
+    margin-top: 20px;
+  }
+  
+  .patients-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .patients-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .patients-list li:last-child {
+    border-bottom: none;
+  }
+  

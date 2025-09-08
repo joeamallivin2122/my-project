@@ -1,0 +1,185 @@
+/* ✅ Full-Screen Signup Container */
+.signup-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ✅ Background Image with Blur Effect */
+.signup-background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("C:/Users/joe amal/Downloads/my-app (4)/my-app (2)/my-app/public/cre (1).jpg") no-repeat center center/cover;
+  filter: blur(8px);
+  z-index: -1;
+}
+
+/* ✅ Signup Box */
+.signup-box {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 90%;
+}
+
+/* ✅ Title & Subtitle */
+.signup-box h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c7a7b;
+}
+
+.signup-box p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* ✅ Phone Number Input */
+.phone-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ✅ Send OTP Button */
+.send-otp-button {
+  background-color: #3182ce;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.send-otp-button:hover {
+  background-color: #2b6cb0;
+}
+
+/* ✅ OTP Input */
+.otp-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ✅ OTP Verify Button */
+.otp-button {
+  background-color: #0077b6;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.otp-button:hover {
+  background-color: #005f99;
+}
+
+/* ✅ Resend OTP */
+.resend-otp {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.resend-otp span {
+  color: #0077b6;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* ✅ Go Back Link */
+.go-back {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #3182ce;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.go-back:hover {
+  color: #2b6cb0;
+}
+
+/* ✅ Sign Up Button */
+.signup-button {
+  background-color: #3182ce;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.signup-button:hover {
+  background-color: #2b6cb0;
+}
+
+/* ✅ Click Here Button */
+.click-here-button {
+  background-color: #3182ce;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.click-here-button:hover {
+  background-color: #2b6cb0;
+}
+
+/* ✅ Login Here Link */
+.login-here {
+  font-size: 14px;
+  color: #3182ce;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.login-here:hover {
+  color: #2b6cb0;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 600px) {
+  .signup-box {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .signup-box h2 {
+    font-size: 20px;
+  }
+}
