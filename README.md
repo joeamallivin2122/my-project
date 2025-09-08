@@ -6,11 +6,11 @@ A modern, responsive, and user-friendly React app that simplifies the healthcare
 
 
 
-- Doctor Search**: Find doctors by name or specialty.
-- Real-time Availability**: View slots instantly.
-- Book Appointments**: Confirm bookings in just a few clicks.
--Secure Payments**: Integrated payment gateway.
--Responsive Design**: Works smoothly on desktop & mobile.
+- Doctor Search: Find doctors by name or specialty.
+- Real-time Availability: View slots instantly.
+- Book Appointments: Confirm bookings in just a few clicks.
+-Secure Payments: Integrated payment gateway.
+-Responsive Design: Works smoothly on desktop & mobile.
 - User Auth: Login/Signup features.
 
 ---
